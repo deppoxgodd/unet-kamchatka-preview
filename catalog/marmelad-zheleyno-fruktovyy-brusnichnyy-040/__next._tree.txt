@@ -1,0 +1,7 @@
+:HL["/unet-kamchatka-preview/_next/static/chunks/34vl7f2pf6ycl.css","style"]
+:HC["/",""]
+:HL["/unet-kamchatka-preview/_next/static/chunks/1a7g-jwzk-83i.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"marmelad-zheleyno-fruktovyy-brusnichnyy-040","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"catalog","h":262212,"c":"$Q2"}]]
+0:{"b":"Cff-rTz2TEORIYm5bKZwi","t":{"t":{"s":"","h":262168,"c":"$Q1"}}}
