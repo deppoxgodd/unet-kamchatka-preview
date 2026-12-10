@@ -1,7 +1,7 @@
-:HL["/unet-kamchatka-preview/_next/static/chunks/2c1skqfk-r_bp.css","style"]
-:HL["/unet-kamchatka-preview/_next/static/chunks/0595ji20bejiq.css","style"]
+:HL["/unet-kamchatka-preview/_next/static/chunks/1bw_gonuikm4w.css","style"]
+:HL["/unet-kamchatka-preview/_next/static/chunks/358kcht5sq3es.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"kisel-pit-evoy-vishnya-018","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"catalog","h":262212,"c":"$Q2"}]]
-0:{"b":"4TkU_NQyVSOpPV0URzQ_R","t":{"t":{"s":"","h":262168,"c":"$Q1"}}}
+0:{"b":"01lXRD1mFqeH3AUxB0dDE","t":{"t":{"s":"","h":262168,"c":"$Q1"}}}
