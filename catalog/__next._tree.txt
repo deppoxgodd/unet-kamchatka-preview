@@ -1,7 +1,7 @@
-:HL["/unet-kamchatka-preview/_next/static/chunks/1bw_gonuikm4w.css","style"]
-:HL["/unet-kamchatka-preview/_next/static/chunks/358kcht5sq3es.css","style"]
+:HL["/unet-kamchatka-preview/_next/static/chunks/1bnaaxn31xe7d.css","style"]
+:HL["/unet-kamchatka-preview/_next/static/chunks/1zyfonwrqrfej.css","style"]
 :HC["/",""]
-:HL["/unet-kamchatka-preview/_next/static/chunks/24aznm5h06p6b.css","style"]
+:HL["/unet-kamchatka-preview/_next/static/chunks/3ig2ron3yw80e.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"catalog","h":68,"c":"$Q2"}]]
-0:{"b":"01lXRD1mFqeH3AUxB0dDE","t":{"t":{"s":"","h":24,"c":"$Q1"}}}
+0:{"b":"sSPiAzeRurZHRDN6nrkIx","t":{"t":{"s":"","h":24,"c":"$Q1"}}}
